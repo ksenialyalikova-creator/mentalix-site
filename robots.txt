@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /privacy.html
+Disallow: /consent.html
+
+# После публикации замените example.ru на ваш домен
+Sitemap: https://example.ru/sitemap.xml

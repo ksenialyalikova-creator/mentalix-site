@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<!-- Mentalix landing, версия 2: hero = растровая картинка assets/img/hero.webp (планшет + телефон) -->
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentalix — развитие управленческих компетенций руководителей</title>
+  <meta name="description" content="Mentalix — система, которая объединяет цифровую платформу, профессиональный коучинг и доказательные подходы, чтобы развитие руководителей превращалось в устойчивую управленческую практику.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="canonical" href="https://example.ru/">
+  <!-- Open Graph (после публикации замените example.ru на ваш домен) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mentalix">
+  <meta property="og:title" content="Mentalix — развитие управленческих компетенций руководителей">
+  <meta property="og:description" content="Цифровая платформа, профессиональный коучинг и доказательный подход — развитие руководителей превращается в измеримые действия.">
+  <meta property="og:url" content="https://example.ru/">
+  <meta property="og:image" content="https://example.ru/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="preload" href="assets/fonts/golos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/golos-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css?v=2">
+</head>
+<body>
+
+<!-- ============ SVG-спрайт иконок ============ -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3 3 7.5 12 12l9-4.5L12 3Z"/><path d="m3 12 9 4.5L21 12"/><path d="m3 16.5 9 4.5 9-4.5"/>
+  </symbol>
+  <symbol id="i-user-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5 1.3 0 2.5.3 3.5.9"/><path d="m16 17.5 2.2 2.2L22 15.5"/>
+  </symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9.5 4A2.5 2.5 0 0 0 7 6.5c0 .2 0 .3.1.5A2.7 2.7 0 0 0 5 9.5c0 .9.4 1.7 1 2.2A2.8 2.8 0 0 0 7.3 17c.2 1.7 1.5 3 3.2 3 1 0 1.5-.6 1.5-1.5V5.5C12 4.7 11.3 4 10.5 4h-1Z"/>
+    <path d="M14.5 4A2.5 2.5 0 0 1 17 6.5c0 .2 0 .3-.1.5a2.7 2.7 0 0 1 2.1 2.5c0 .9-.4 1.7-1 2.2A2.8 2.8 0 0 1 16.7 17c-.2 1.7-1.5 3-3.2 3-1 0-1.5-.6-1.5-1.5"/>
+  </symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 3.5h7L18.5 8v11a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 19V5A1.5 1.5 0 0 1 7 3.5Z"/><path d="M14 3.5V8h4.5"/><path d="M8.5 12.5h7M8.5 16h5"/>
+  </symbol>
+  <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9" cy="8.5" r="3.2"/><path d="M3 19.5c.5-3 2.8-4.8 6-4.8s5.5 1.8 6 4.8"/><circle cx="17" cy="9.5" r="2.4"/><path d="M16.5 14.9c2 .4 3.6 1.9 4 4.1"/>
+  </symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="7" width="16" height="13" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/><path d="M4 12.5h16"/>
+  </symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m3.5 16.5 5.5-5.5 3.5 3.5 7-7"/><path d="M14.5 7.5h5v5"/>
+  </symbol>
+  <symbol id="i-loop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 12a8 8 0 0 1-14.3 4.9"/><path d="M4 12a8 8 0 0 1 14.3-4.9"/><path d="M18.5 3.6v3.8h-3.8"/><path d="M5.5 20.4v-3.8h3.8"/>
+  </symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="8.5"/><path d="m15.2 8.8-1.9 4.5-4.5 1.9 1.9-4.5 4.5-1.9Z"/>
+  </symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 3.5 12.8 8.9 18.2 10.7 12.8 12.5 11 17.9 9.2 12.5 3.8 10.7 9.2 8.9 11 3.5Z"/>
+    <path d="M18.6 15.2 19.3 17.1 21.2 17.8 19.3 18.5 18.6 20.4 17.9 18.5 16 17.8 17.9 17.1 18.6 15.2Z"/>
+  </symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/>
+  </symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 20h16"/><path d="M7 20V13M12 20V8M17 20v-9"/>
+  </symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3.5 19 6v5.5c0 4.3-2.9 7.4-7 9-4.1-1.6-7-4.7-7-9V6l7-2.5Z"/><path d="m9 12 2.2 2.2L15.2 10"/>
+  </symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/>
+  </symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4.5 12h14"/><path d="m13 6.5 5.5 5.5L13 17.5"/>
+  </symbol>
+  <symbol id="i-chev-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m14 6-6 6 6 6"/>
+  </symbol>
+  <symbol id="i-chev-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m10 6 6 6-6 6"/>
+  </symbol>
+  <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20.5 3.5 10.5 13.5"/><path d="M20.5 3.5 14 20.5l-3.5-7-7-3.5 17-6.5Z"/>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m5 12.5 4.5 4.5L19 7.5"/>
+  </symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 7h16M4 12h16M4 17h16"/>
+  </symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 6l12 12M18 6 6 18"/>
+  </symbol>
+</svg>
+
+<a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:0;background:#fff;padding:10px 16px;z-index:100" onfocus="this.style.left='8px';this.style.top='8px'" onblur="this.style.left='-9999px'">Перейти к содержанию</a>
+
+<!-- ============ Шапка ============ -->
+<header class="header" id="header">
+  <div class="container header-in">
+    <a class="logo" href="#top" aria-label="Mentalix — на главную">
+      <span class="logo-mark"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg></span>
+      Mentalix
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#problem">Проблема</a>
+      <a href="#how">Как это работает</a>
+      <a href="#platform">Платформа</a>
+      <a href="#pilot">Пилот</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn--primary btn--sm btn--header" href="#demo">Запросить демо</a>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav">
+        <svg class="ic ic-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="ic ic-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#problem">Проблема</a>
+    <a href="#how">Как это работает</a>
+    <a href="#platform">Платформа</a>
+    <a href="#pilot">Пилот</a>
+    <a class="btn btn--primary" href="#demo">Запросить демо</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1 id="hero-title">Развиваем управленческие компетенции и превращаем развитие в измеримые действия</h1>
+        <p class="hero-lead">Mentalix — система, которая объединяет цифровую платформу, профессиональный коучинг и доказательные подходы, чтобы развитие руководителей превращалось в устойчивую управленческую практику.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="#demo">Запросить демо <svg class="ic ic--arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <a class="btn btn--ghost" href="#how">Как работает платформа</a>
+        </div>
+      </div>
+
+      <!-- Визуал hero: картинка «планшет + телефон» (assets/img/hero.webp, фолбэк hero.jpg) -->
+      <div class="hero-visual">
+        <picture>
+          <source srcset="assets/img/hero.webp?v=2" type="image/webp">
+          <img src="assets/img/hero.jpg?v=2" width="768" height="768" decoding="async" fetchpriority="high"
+               alt="Панель управления программой Mentalix на планшете: метрики, прогресс компетенций и топ-3 компетенции; на смартфоне — видеосессия с коучем">
+        </picture>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Три преимущества ============ -->
+  <section class="section section--tight" aria-label="Ключевые элементы системы">
+    <div class="container">
+      <div class="features-grid">
+        <article class="fcard reveal">
+          <div class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></div>
+          <h3>Цифровая платформа</h3>
+          <p>Единое пространство для участников, коучей и HR-команды — с разными ролями, уровнями доступа и инструментами ведения программы.</p>
+        </article>
+        <article class="fcard fcard--accent reveal" style="transition-delay:.08s">
+          <div class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-user-check"/></svg></div>
+          <h3>Профессиональный коучинг</h3>
+          <p>Индивидуальная работа руководителя с организационным коучем вокруг значимой цели развития — в конфиденциальном формате.</p>
+        </article>
+        <article class="fcard reveal" style="transition-delay:.16s">
+          <div class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-brain"/></svg></div>
+          <h3>Доказательный подход</h3>
+          <p>Методология компетенций, диагностика и логика программы опираются на исследования в области организационной психологии и развития лидерства.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Проблема ============ -->
+  <section class="section section--tight" id="problem" aria-labelledby="problem-title">
+    <div class="container">
+      <div class="panel">
+        <div class="sec-head reveal">
+          <span class="badge">Проблема</span>
+          <h2 class="sec-title" id="problem-title">Стратегия не даёт результата, если руководители не переводят её в действия</h2>
+        </div>
+        <div class="problem-grid">
+          <article class="pcard reveal">
+            <h3>Сильный специалист не всегда готов быть руководителем</h3>
+            <p>Не выстроена работа команды — рост подразделения замедляется</p>
+          </article>
+          <article class="pcard reveal" style="transition-delay:.06s">
+            <h3>Руководители ждут решений сверху и не берут инициативу</h3>
+            <p>Приоритеты реализуются медленнее, задачи «зависают»</p>
+          </article>
+          <article class="pcard reveal" style="transition-delay:.12s">
+            <h3>Обучение проходит отдельно от реальной работы</h3>
+            <p>Знания не превращаются в новые управленческие практики</p>
+          </article>
+          <article class="pcard reveal" style="transition-delay:.18s">
+            <h3>HR не видит прогресс развития между оценками</h3>
+            <p>Сложно доказать эффект программы и скорректировать её вовремя</p>
+          </article>
+        </div>
+        <p class="problem-note reveal">Mentalix связывает развитие компетенций с конкретными рабочими целями, действиями и наблюдаемой динамикой.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Решение: 5 шагов ============ -->
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="badge badge--gray">Решение</span>
+        <h2 class="sec-title" id="how-title">Один контур развития: от оценки компетенции до устойчивого поведения в работе</h2>
+      </div>
+      <ol class="steps" style="list-style:none;padding:0;margin:0">
+        <li class="step reveal">
+          <div class="step-ic"><span class="step-num">1</span><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg></div>
+          <div>
+            <h3>Выбор фокус-компетенции</h3>
+            <p>Компания определяет приоритет развития для группы руководителей</p>
+          </div>
+        </li>
+        <li class="step reveal" style="transition-delay:.06s">
+          <div class="step-ic"><span class="step-num">2</span><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg></div>
+          <div>
+            <h3>Диагностика стартовой точки</h3>
+            <p>Оценка уровня компетенции и выявление зон роста участников</p>
+          </div>
+        </li>
+        <li class="step reveal" style="transition-delay:.12s">
+          <div class="step-ic"><span class="step-num">3</span><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg></div>
+          <div>
+            <h3>Цель и индивидуальный маршрут</h3>
+            <p>Участник вместе с коучем формулирует рабочую цель и конкретные действия</p>
+          </div>
+        </li>
+        <li class="step reveal" style="transition-delay:.18s">
+          <div class="step-ic"><span class="step-num">4</span><svg class="ic" aria-hidden="true"><use href="#i-sliders"/></svg></div>
+          <div>
+            <h3>Регулярная практика и сопровождение</h3>
+            <p>Участник применяет действия в работе, осмысляет опыт с коучем и корректирует маршрут</p>
+          </div>
+        </li>
+        <li class="step reveal" style="transition-delay:.24s">
+          <div class="step-ic"><span class="step-num">5</span><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></div>
+          <div>
+            <h3>Аналитика прогресса</h3>
+            <p>Компания получает согласованную картину изменений на уровне группы с соблюдением конфиденциальности</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ Платформа ============ -->
+  <section class="section" id="platform" aria-labelledby="platform-title">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="badge badge--gray">Платформа</span>
+        <h2 class="sec-title" id="platform-title">Платформа — единое пространство для развития управленческих компетенций</h2>
+      </div>
+
+      <div class="platform-grid">
+        <!-- Карусель с интерфейсами платформы -->
+        <div class="carousel reveal" id="carousel" role="region" aria-roledescription="карусель" aria-label="Интерфейсы платформы Mentalix">
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="carouselTrack">
+
+              <!-- Слайд 1: HR Dashboard -->
+              <div class="slide" role="group" aria-roledescription="слайд" aria-label="1 из 4: HR Dashboard">
+                <div class="mock">
+                  <div class="mock-head">
+                    <div>
+                      <div class="mock-title">HR Dashboard</div>
+                      <div class="mock-sub">Изменения в поведении · поведенческий рост фокусных компетенций участников</div>
+                    </div>
+                    <span class="mock-ic"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></span>
+                  </div>
+                  <div class="mock-bar"><i style="width:55%"></i></div>
+                  <div class="mock-box">
+                    <div class="mock-label">Участники с ростом компетенций</div>
+                    <div class="mock-big">67% <span>(12 из 18)</span></div>
+                    <div class="mock-legend">
+                      <span><i class="dot-full"></i>Полное: 6</span>
+                      <span><i class="dot-part"></i>Частичное: 6</span>
+                      <span><i class="dot-zero"></i>Без изменений: 6</span>
+                    </div>
+                  </div>
+                  <div class="mock-box">
+                    <div class="mock-label">Изменения по компетенциям</div>
+                    <div class="mock-row head"><span>Компетенция</span><span class="num">Полное</span><span class="num">Частичное</span><span class="num">Нет</span><span style="text-align:right">Доля</span></div>
+                    <div class="mock-row"><b>Эмоциональный интеллект</b><span class="num">2</span><span class="num">2</span><span class="num">1</span><span class="share"><span class="track"><i style="width:80%"></i></span><em>80%</em></span></div>
+                    <div class="mock-row"><b>Стратегическое мышление</b><span class="num">2</span><span class="num">3</span><span class="num">2</span><span class="share"><span class="track"><i style="width:71%"></i></span><em>71%</em></span></div>
+                    <div class="mock-row"><b>Управленческая инициатива</b><span class="num">2</span><span class="num">1</span><span class="num">3</span><span class="share"><span class="track"><i style="width:50%"></i></span><em>50%</em></span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Слайд 2: Кабинет участника -->
+              <div class="slide" role="group" aria-roledescription="слайд" aria-label="2 из 4: Кабинет участника">
+                <div class="mock">
+                  <div class="mock-head">
+                    <div>
+                      <div class="mock-title">Кабинет участника</div>
+                      <div class="mock-sub">Мой маршрут развития · фокусная компетенция и рабочие действия</div>
+                    </div>
+                    <span class="mock-ic"><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg></span>
+                  </div>
+                  <div class="mock-box">
+                    <span class="mock-tag mock-tag--orange">Фокус-компетенция</span>
+                    <div class="mock-text"><b>Управленческая инициатива</b> — видеть возможности для улучшений, принимать решения и двигать изменения</div>
+                  </div>
+                  <div class="mock-grid" style="margin-top:12px">
+                    <div class="mock-box">
+                      <div class="mock-label">Моя рабочая цель</div>
+                      <div class="mock-text">Предлагать улучшения процессов и доводить их до измеримого результата</div>
+                      <div class="mock-note">Ориентир: одна инициатива в месяц</div>
+                    </div>
+                    <div class="mock-box">
+                      <div class="mock-label">Действия на неделю</div>
+                      <ul class="mock-list">
+                        <li class="done"><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>Зафиксировать идею улучшения</li>
+                        <li class="done"><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>Обсудить внедрение с руководителем</li>
+                        <li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>Провести встречу с командой</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="mock-box">
+                    <div class="mock-label">Динамика компетенций</div>
+                    <div class="comp-row"><span>Эмоциональный интеллект</span><span class="track"><i style="width:80%"></i></span><em>80%</em></div>
+                    <div class="comp-row"><span>Стратегическое мышление</span><span class="track"><i style="width:71%"></i></span><em>71%</em></div>
+                    <div class="comp-row"><span>Управленческая инициатива</span><span class="track"><i style="width:50%"></i></span><em>50%</em></div>
+                  </div>
+                  <div class="mock-note">Следующая сессия с коучем согласована · пространство для рефлексии открыто</div>
+                </div>
+              </div>
+
+              <!-- Слайд 3: Кабинет коуча -->
+              <div class="slide" role="group" aria-roledescription="слайд" aria-label="3 из 4: Кабинет коуча">
+                <div class="mock">
+                  <div class="mock-head">
+                    <div>
+                      <div class="mock-title">Кабинет коуча</div>
+                      <div class="mock-sub">Подготовка к сессии · договорённости и непрерывность сопровождения</div>
+                    </div>
+                    <span class="mock-ic"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span>
+                  </div>
+                  <div class="mock-box">
+                    <div class="mock-label">Участники программы</div>
+                    <div class="mock-participant">
+                      <span class="mp-ava">01</span>
+                      <span class="mp-info"><span class="mp-name">Участник 01</span><span class="mp-sub">Управленческая инициатива · сессия 4 из 6</span></span>
+                      <span class="mp-chip mp-chip--ok">Готов к сессии</span>
+                    </div>
+                    <div class="mock-participant">
+                      <span class="mp-ava">02</span>
+                      <span class="mp-info"><span class="mp-name">Участник 01</span><span class="mp-sub">Стратегическое мышление · сессия 2 из 6</span></span>
+                      <span class="mp-chip mp-chip--wait">Нужна поддержка</span>
+                    </div>
+                    <div class="mock-participant">
+                      <span class="mp-ava">03</span>
+                      <span class="mp-info"><span class="mp-name">Участник 03</span><span class="mp-sub">Эмоциональный интеллект · сессия 5 из 6</span></span>
+                      <span class="mp-chip mp-chip--ok">Готов к сессии</span>
+                    </div>
+                  </div>
+                  <div class="mock-grid" style="margin-top:12px">
+                    <div class="mock-box">
+                      <div class="mock-label">Повестка сессии</div>
+                      <ul class="mock-list">
+                        <li class="done"><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>Итоги действий за неделю</li>
+                        <li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>Рабочая ситуация: выбор приоритета</li>
+                        <li><span class="tick"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>Договорённости на следующую неделю</li>
+                      </ul>
+                    </div>
+                    <div class="mock-box">
+                      <div class="mock-label">Прошлые договорённости</div>
+                      <div class="mock-big" style="font-size:22px;color:var(--navy)">2 из 3 <span>выполнены</span></div>
+                      <div class="mock-bar" style="margin:10px 0 0"><i style="width:67%"></i></div>
+                      <div class="mock-note">Конфиденциальное пространство сессии — только для участника и коуча</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Слайд 4: Аналитика программы -->
+              <div class="slide" role="group" aria-roledescription="слайд" aria-label="4 из 4: Аналитика программы">
+                <div class="mock">
+                  <div class="mock-head">
+                    <div>
+                      <div class="mock-title">Аналитика программы</div>
+                      <div class="mock-sub">Сводка для HR и L&amp;D · агрегированные данные без персональных результатов</div>
+                    </div>
+                    <span class="mock-ic"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></span>
+                  </div>
+                  <div class="mock-metrics">
+                    <div class="mock-metric"><b>78%</b><span>Вовлечённость</span></div>
+                    <div class="mock-metric"><b>96%</b><span>Сессии проведены</span></div>
+                    <div class="mock-metric"><b>67%</b><span>Участники с ростом</span></div>
+                  </div>
+                  <div class="mock-box" style="margin-top:12px">
+                    <div class="mock-label">Динамика роста группы по этапам</div>
+                    <div class="mock-bars">
+                      <div class="mock-bar-col"><i style="height:42%"></i><span>Старт</span></div>
+                      <div class="mock-bar-col"><i style="height:55%"></i><span>1 месяц</span></div>
+                      <div class="mock-bar-col"><i style="height:63%"></i><span>2 месяца</span></div>
+                      <div class="mock-bar-col"><i style="height:71%"></i><span>3 месяца</span></div>
+                    </div>
+                  </div>
+                  <div class="mock-box">
+                    <div class="mock-label">Фокусные компетенции программы</div>
+                    <div class="comp-row"><span>Эмоциональный интеллект</span><span class="track"><i style="width:80%"></i></span><em>80%</em></div>
+                    <div class="comp-row"><span>Стратегическое мышление</span><span class="track"><i style="width:71%"></i></span><em>71%</em></div>
+                    <div class="comp-row"><span>Управленческая инициатива</span><span class="track"><i style="width:50%"></i></span><em>50%</em></div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          <button class="car-arrow car-arrow--prev" type="button" id="carPrev" aria-label="Предыдущий слайд">
+            <svg class="ic" aria-hidden="true"><use href="#i-chev-left"/></svg>
+          </button>
+          <button class="car-arrow car-arrow--next" type="button" id="carNext" aria-label="Следующий слайд">
+            <svg class="ic" aria-hidden="true"><use href="#i-chev-right"/></svg>
+          </button>
+          <div class="car-dots" id="carDots" role="tablist" aria-label="Выбор слайда"></div>
+        </div>
+
+        <!-- Карточки ролей и принципов -->
+        <div class="pcards">
+          <article class="pcard2 pcard2--wide reveal">
+            <div class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg></div>
+            <h3>Для участника</h3>
+            <p>Личный маршрут развития: моя компетенция, цель, ориентиры действий, пространство для самостоятельной рефлексии.</p>
+          </article>
+          <article class="pcard2 reveal" style="transition-delay:.06s">
+            <div class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></div>
+            <h3>Для коуча</h3>
+            <p>Подготовка к сессии, фиксация договорённостей и поддержка непрерывности работы с участником.</p>
+          </article>
+          <article class="pcard2 reveal" style="transition-delay:.12s">
+            <div class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></div>
+            <h3>Для HR / L&amp;D</h3>
+            <p>Группы, динамика компетенций, вовлечённость, статус программ и отчётность.</p>
+          </article>
+          <article class="pcard2 reveal" style="transition-delay:.18s">
+            <div class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-brain"/></svg></div>
+            <h3>Методология</h3>
+            <p>Подходы, основанные на современных исследованиях в психологии, коучинге и развитии лидерства.</p>
+          </article>
+          <article class="pcard2 reveal" style="transition-delay:.24s">
+            <div class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg></div>
+            <h3>Конфиденциальность</h3>
+            <p>Разделение персонального коучингового пространства и агрегированной аналитики для компании.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Пилот ============ -->
+  <section class="section section--tight" id="pilot" aria-labelledby="pilot-title">
+    <div class="container">
+      <div class="panel">
+        <div class="sec-head reveal">
+          <span class="badge">Пилот</span>
+          <h2 class="sec-title" id="pilot-title">Запустите программу развития руководителей с Mentalix</h2>
+          <p class="sec-lead">Начните с готового сценария по компетенции «Управленческая инициатива» или настройте программу под приоритет развития вашей команды.</p>
+        </div>
+
+        <div class="pilot-grid">
+          <article class="plan plan--std reveal">
+            <div class="plan-ic"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg></div>
+            <span class="plan-tag">Стандартный пакет</span>
+            <h3>Готовый сценарий: Управленческая инициатива</h3>
+            <p class="plan-dur">Длительность: 3 месяца</p>
+            <p>Готовый методологический и цифровой контур для развития способности руководителей видеть возможности для улучшений, принимать решения и двигать изменения.</p>
+          </article>
+          <article class="plan plan--ind reveal" style="transition-delay:.08s">
+            <div class="plan-ic"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></div>
+            <span class="plan-tag">Индивидуальный пакет</span>
+            <h3>Настраиваемая программа</h3>
+            <p class="plan-dur">Рассчитывается индивидуально</p>
+            <p>Пилотная группа, фокус-компетенция, формат сопровождения и состав аналитики определяются совместно с вашей HR-командой.</p>
+          </article>
+        </div>
+        <div class="pilot-cta reveal">
+          <a class="btn btn--primary" href="#demo">Обсудить пилот <svg class="ic ic--arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Что входит в пилотную программу / для кого подходит ============ -->
+  <section class="section" id="pilot-program" aria-label="Состав пилотной программы и аудитория">
+    <div class="container pd-grid">
+      <div class="pd-col reveal">
+        <div class="pd-head">
+          <span class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg></span>
+          <h2>Что входит в пилотную программу</h2>
+        </div>
+        <ol class="flow">
+          <li>
+            <span class="flow-num">01</span>
+            <div><h3>Настраиваем программу</h3><p>Пилотная группа, фокусные компетенции и формат программы.</p></div>
+          </li>
+          <li>
+            <span class="flow-num">02</span>
+            <div><h3>Открываем доступ к платформе</h3><p>Рабочие пространства для участников, коучей и HR.</p></div>
+          </li>
+          <li>
+            <span class="flow-num">03</span>
+            <div><h3>Проходим маршрут развития</h3><p>Диагностика, личные цели и коучинговое сопровождение.</p></div>
+          </li>
+          <li>
+            <span class="flow-num">04</span>
+            <div><h3>Подводим итоги</h3><p>Агрегированная динамика группы и основа для следующих решений.</p></div>
+          </li>
+        </ol>
+        <div class="note">
+          <svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>
+          <span>Mentalix объединяет участников, коучей и HR в едином цифровом контуре — с разделением ролей и соблюдением конфиденциальности.</span>
+        </div>
+      </div>
+
+      <div class="pd-col reveal" style="transition-delay:.08s">
+        <div class="pd-head">
+          <span class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg></span>
+          <h2>Для кого подходит</h2>
+        </div>
+        <div class="who">
+          <article class="who-card">
+            <div class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></div>
+            <h3>Руководители среднего и линейного звена</h3>
+            <p>Ускорить реализацию изменений и повысить качество управленческих решений</p>
+          </article>
+          <article class="who-card">
+            <div class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-brief"/></svg></div>
+            <h3>HR и L&amp;D-команды</h3>
+            <p>Получить измеримый результат программы развития и данных для доказательства эффекта</p>
+          </article>
+          <article class="who-card">
+            <div class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg></div>
+            <h3>Компании в фазе роста или трансформации</h3>
+            <p>Укрепить ответственность руководителей за стратегические результаты</p>
+          </article>
+          <article class="who-card">
+            <div class="ic-tile"><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg></div>
+            <h3>Команды с опытом обучения</h3>
+            <p>Перейти от разовых тренингов к непрерывному развитию с измеримой динамикой</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Форма заявки ============ -->
+  <section class="demo" id="demo" aria-labelledby="demo-title">
+    <div class="container demo-inner">
+      <h2 id="demo-title">Запросите демо и запустите управляемый процесс</h2>
+      <p class="demo-lead">На ознакомительной встрече покажем платформу, разберём вашу задачу и предложим формат пилота для группы руководителей.</p>
+
+      <form class="demo-form" id="demoForm" novalidate>
+        <!-- Honeypot для ботов (не заполнять) -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="website">Не заполняйте это поле</label>
+          <input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="field">
+          <label for="f-name">Имя</label>
+          <input type="text" id="f-name" name="name" placeholder="Ваше имя" autocomplete="name" required>
+          <div class="err" id="err-name">Укажите, как к вам обращаться</div>
+        </div>
+
+        <div class="field">
+          <label for="f-company">Компания</label>
+          <input type="text" id="f-company" name="company" placeholder="Название компании" autocomplete="organization">
+        </div>
+
+        <div class="field">
+          <label for="f-contact">Телефон или email</label>
+          <input type="text" id="f-contact" name="contact" placeholder="Телефон или email" autocomplete="email" inputmode="email" required>
+          <div class="err" id="err-contact">Введите телефон или корректный email</div>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" id="f-consent1" name="consent_pd" required>
+          <span class="check-box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+          <span class="check-text">Я даю согласие на обработку моих персональных данных для обработки заявки, связи со мной, демонстрации платформы Mentalix и подготовки предложения в соответствии с <a href="consent.html" target="_blank" rel="noopener">согласием на обработку</a> и <a href="privacy.html" target="_blank" rel="noopener">Политикой конфиденциальности и обработки персональных данных</a></span>
+          <span class="err" id="err-consent1">Нужно согласие на обработку персональных данных</span>
+        </label>
+
+        <label class="check">
+          <input type="checkbox" id="f-consent2" name="consent_marketing">
+          <span class="check-box"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
+          <span class="check-text">Я даю <a href="consent.html" target="_blank" rel="noopener">согласие</a> получать по указанным контактам информационные и рекламные материалы о продуктах, услугах и мероприятиях Mentalix. Согласие можно отозвать в любой момент.</span>
+        </label>
+
+        <button class="btn btn--cta btn--block" type="submit" id="submitBtn">
+          <span id="submitLabel">Запросить демонстрацию</span>
+          <svg class="ic" aria-hidden="true"><use href="#i-send"/></svg>
+        </button>
+
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        <p class="form-note">Нажимая кнопку, вы соглашаетесь с условиями обработки персональных данных.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ============ Подвал ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="Mentalix — наверх">
+          <span class="logo-mark"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg></span>
+          Mentalix
+        </a>
+        <p>Система развития управленческих компетенций руководителей: цифровая платформа, профессиональный коучинг и доказательный подход.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Разделы</h4>
+          <a href="#how">Как это работает</a>
+          <a href="#platform">Платформа</a>
+          <a href="#pilot">Пилот</a>
+          <a href="#demo">Запросить демо</a>
+        </div>
+        <div class="footer-col">
+          <h4>Документы</h4>
+          <a href="privacy.html">Политика конфиденциальности</a>
+          <a href="consent.html">Согласие на обработку данных</a>
+        </div>
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <!-- TODO: замените e-mail на ваш реальный адрес -->
+          <a href="mailto:hello@mentalix.ru">hello@mentalix.ru</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Mentalix. Все права защищены.</span>
+      <span>Политика конфиденциальности · Согласие на обработку персональных данных</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js?v=2" defer></script>
+</body>
+</html>
