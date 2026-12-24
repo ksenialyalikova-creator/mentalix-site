@@ -54,7 +54,7 @@ python3 -m http.server 8000
 
 | Что | Где | На что |
 |---|---|---|
-| `example.ru` | `index.html` (canonical, `og:url`, `og:image`), `robots.txt`, `sitemap.xml` | ваш домен, например `mentalix.ru` |
+| ~~домен~~ | уже подставлен `mentalix.tech` в `index.html` (canonical, `og:url`, `og:image`), `robots.txt`, `sitemap.xml` | ничего менять не нужно |
 | e-mail для формы | `assets/js/main.js` → `var CONTACT_EMAIL` | ваш e-mail |
 | e-mail в подвале | `index.html` → ссылка `mailto:` (помечена `TODO`) | ваш e-mail |
 | Реквизиты `[наименование оператора, ИНН, адрес]`, `[e-mail]`, дата редакции | `privacy.html`, `consent.html` | ваши данные (обязательно для 152-ФЗ) |
